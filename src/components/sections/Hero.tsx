@@ -1,7 +1,7 @@
 "use client";
 
 import { useLanguage } from "@/context/LanguageContext";
-import { ChevronDown, MessageCircle, Pause, Play, Sparkles } from "lucide-react";
+import { ArrowRight, Calculator, ChevronDown, MessageCircle, Pause, Play, Sparkles } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import placeholderImages from "@/lib/placeholder-images.json";
 import { ObfuscatedContact } from "../ui/obfuscated-contact";
@@ -94,7 +94,7 @@ export function Hero() {
 
             {/* Foreground Content - Stacked below the video on mobile/tablet, left-aligned on desktop */}
             <div className="container mx-auto px-4 md:px-6 relative z-10 fluid-container -mt-2 sm:mt-0">
-                <div className="max-w-[440px] lg:max-w-[430px] xl:max-w-[470px] mx-auto lg:mx-0 space-y-2.5 md:space-y-4 bg-card/90 backdrop-blur-md p-5 sm:p-6 md:p-7 rounded-[1.75rem] md:rounded-[2rem] border border-primary/15 shadow-2xl">
+                <div className="max-w-[460px] lg:max-w-[455px] xl:max-w-[480px] mx-auto lg:mx-0 space-y-2.5 md:space-y-4 bg-card/90 backdrop-blur-md p-5 sm:p-6 md:p-7 rounded-[1.75rem] md:rounded-[2rem] border border-primary/15 shadow-2xl">
                     <div className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 px-3 py-1 text-[0.6rem] md:text-[0.65rem] font-black tracking-[0.16em] text-primary uppercase">
                         <Sparkles aria-hidden="true" className="h-3 w-3 md:h-3.5 md:w-3.5 text-accent shrink-0" />
                         <span>{t("hero.overline")}</span>
@@ -120,23 +120,53 @@ export function Hero() {
                     </div>
 
                     {/* Primary & Secondary CTAs */}
-                    <div className="flex flex-col sm:flex-row gap-2 md:gap-2.5 pt-1">
+                    <div className="flex flex-col sm:flex-row gap-2.5 pt-1">
                         <ObfuscatedContact
                             value="5493454128571"
                             type="phone"
                             text={t("hero.cta.whatsapp")}
                             message={t("ready.whatsapp.message")}
-                            className="inline-flex items-center justify-center gap-2 h-10 md:h-11 rounded-full bg-primary hover:bg-primary/95 text-white hover:text-white font-black tracking-wider text-[11px] md:text-xs uppercase px-5 shadow-xl shadow-primary/25 transition-transform hover:scale-[1.02] border border-white/15"
+                            className="flex-1 inline-flex items-center justify-center gap-2 h-11 rounded-full bg-primary hover:bg-primary/95 text-white hover:text-white font-black tracking-wide text-[11px] uppercase px-3.5 sm:px-4 whitespace-nowrap shadow-xl shadow-primary/25 transition-transform hover:scale-[1.02] border border-white/15"
                         >
-                            <MessageCircle aria-hidden="true" className="h-3.5 w-3.5 md:h-4 md:w-4 text-accent" />
+                            <MessageCircle aria-hidden="true" className="h-4 w-4 text-accent shrink-0" />
                         </ObfuscatedContact>
 
                         <a
                             href="#local"
-                            className="inline-flex items-center justify-center gap-1.5 h-9 md:h-11 rounded-full bg-secondary hover:bg-secondary/80 text-primary font-bold text-[11px] md:text-xs px-4 transition-colors border border-primary/15"
+                            className="inline-flex items-center justify-center gap-1.5 h-11 rounded-full bg-secondary hover:bg-secondary/80 text-primary font-black tracking-wide text-[11px] uppercase px-3.5 sm:px-4 whitespace-nowrap transition-colors border border-primary/15 shrink-0"
                         >
                             <span>{t("hero.cta.explore")}</span>
-                            <ChevronDown aria-hidden="true" className="h-3.5 w-3.5 md:h-4 md:w-4 text-accent" />
+                            <ChevronDown aria-hidden="true" className="h-4 w-4 text-accent shrink-0" />
+                        </a>
+                    </div>
+
+                    {/* Drink Calculator Feature Banner — Vibrant Gold */}
+                    <div className="pt-2.5 border-t border-primary/10">
+                        <a
+                            href="#calculadora"
+                            className="group relative flex items-center gap-3 rounded-2xl bg-gradient-to-r from-[#b5721f] via-[#c8842a] to-[#d99a3e] hover:from-[#a56619] hover:to-[#ce8f33] px-3.5 py-3 text-white shadow-lg shadow-accent/30 border border-white/25 transition-all duration-200 hover:scale-[1.015] hover:shadow-xl hover:shadow-accent/35"
+                        >
+                            <div className="h-10 w-10 rounded-xl bg-white/20 backdrop-blur-sm border border-white/30 text-white flex items-center justify-center shrink-0 shadow-inner group-hover:scale-105 transition-transform">
+                                <Calculator aria-hidden="true" className="h-5 w-5" />
+                            </div>
+                            <div className="min-w-0 flex-1">
+                                <span className="inline-block rounded-full bg-primary/85 px-2 py-0.5 text-[9px] font-black tracking-[0.14em] uppercase text-white mb-1">
+                                    {t("hero.calc.badge")}
+                                </span>
+                                <span className="block text-xs sm:text-[13px] font-black text-white leading-tight">
+                                    {t("hero.calc.title")}
+                                </span>
+                                <span className="block text-[11px] text-white/90 font-medium leading-snug mt-0.5">
+                                    {t("hero.calc.desc")}
+                                </span>
+                            </div>
+                            <span className="inline-flex items-center gap-1 rounded-full bg-white text-primary font-black text-[10px] sm:text-[11px] uppercase tracking-wider px-3 py-1.5 shadow-md shrink-0 group-hover:bg-primary group-hover:text-white transition-colors">
+                                <span>{t("hero.calc.cta")}</span>
+                                <ArrowRight
+                                    aria-hidden="true"
+                                    className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5"
+                                />
+                            </span>
                         </a>
                     </div>
                 </div>

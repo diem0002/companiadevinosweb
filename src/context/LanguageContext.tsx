@@ -39,9 +39,13 @@ export const translations: Record<Language, Record<string, string>> = {
         "hero.title.accent": "BRINDAR",
         "hero.subtitle": "Gran variedad de vinos y cepas, whiskies, licores, cervezas importadas, cristalería, copas y regalería empresarial. Asesoramiento personalizado en San Luis 1220.",
         "hero.cta.whatsapp": "Consultar por WhatsApp",
-        "hero.cta.explore": "Descubrir Nuestro Espacio",
+        "hero.cta.explore": "Nuestro Espacio",
         "hero.badge.years": "+20 Años en Concordia",
         "hero.badge.selection": "Vinos · Destilados · Cristalería · Regalos",
+        "hero.calc.badge": "CALCULADORA GRATIS",
+        "hero.calc.title": "¿Organizás un asado o fiesta?",
+        "hero.calc.desc": "Calculá las bebidas en segundos",
+        "hero.calc.cta": "Calcular",
 
         // Features (Categorías del local)
         "features.overline": "TODO PARA EL BUEN BEBER",
@@ -149,9 +153,13 @@ export const translations: Record<Language, Record<string, string>> = {
         "hero.title.accent": "BRINDAR",
         "hero.subtitle": "Grande variedade de vinhos e uvas, whiskies, licores, cervejas importadas, cristaleria, taças e presentes. Atendimento personalizado na San Luis 1220.",
         "hero.cta.whatsapp": "Consultar pelo WhatsApp",
-        "hero.cta.explore": "Conhecer Nosso Espaço",
+        "hero.cta.explore": "Nosso Espaço",
         "hero.badge.years": "+20 Anos em Concordia",
         "hero.badge.selection": "Vinhos · Destilados · Cristaleria · Presentes",
+        "hero.calc.badge": "CALCULADORA GRÁTIS",
+        "hero.calc.title": "Vai fazer churrasco ou festa?",
+        "hero.calc.desc": "Calcule as bebidas em segundos",
+        "hero.calc.cta": "Calcular",
 
         // Features
         "features.overline": "TUDO PARA O BOM BEBER",
